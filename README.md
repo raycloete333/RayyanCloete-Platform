@@ -55,8 +55,9 @@ Currently deepening expertise in:
 ## Certifications
 
 - AWS SysOps Administrator
-- AWS Developer Associate (In Progress)
-- Terraform Associate (Planned)
+- Terraform Associate (In-progress)
+- AWS AI Foundation (Planned)
+- AWS DevOps Professional (Planned)
 - CKAD / CKA / CKS (Planned)
 
 ---
